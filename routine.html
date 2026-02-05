@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Benefits by Age</title>
+    <link rel="stylesheet" href="routine css.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="https://i.ibb.co/BnVgmLj/logo-removebg-preview.png" alt="Logo" class="logo">
+            </div>
+            <button class="nav-toggle" aria-label="Toggle Navigation">
+                ☰
+            </button>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="http://127.0.0.1:5500/land.html">Home</a></li>
+                    <li><a href="#">Wellness Plans</a></li>
+                    <li><a href="http://127.0.0.1:5500/aboutus.html">About Us</a></li>
+                    <li><a href="http://127.0.0.1:5500/c%20us.html">Contact</a></li>
+                    <li><a href="#" class="btn">Login/Sign Up</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h1>FOLLOW TO MAINTAIN GOOD HEALTH</h1>
+
+        <div class="age-selector">
+            <label for="age">Select Your Age Group:</label>
+            <select id="age" onchange="updateHealthInfo()">
+                <option value="child"> 0-12</option>
+                <option value="teen"> 13-19</option>
+                <option value="adult"> 20-60</option>
+                <option value="senior"> 60+</option>
+            </select>
+        </div>
+
+        <div class="health-section">
+            <div class="health-container" id="sleep-container">
+                <h2>Sleep</h2>
+                <button class="toggle-btn" onclick="toggleSection('sleep-info')">Info</button>
+                <div class="info" id="sleep-info">
+                    <p id="sleep-text"></p>
+                </div>
+            </div>
+
+            <div class="health-container" id="water-container">
+                <h2>Water</h2>
+                <button class="toggle-btn" onclick="toggleSection('water-info')"> Info</button>
+                <div class="info" id="water-info">
+                    <p id="water-text"></p>
+                </div>
+            </div>
+
+            <div class="health-container" id="diet-container">
+                <h2>Diet</h2>
+                <button class="toggle-btn" onclick="toggleSection('diet-info')"> Info</button>
+                <div class="info" id="diet-info">
+                    <p id="diet-text"></p>
+                </div>
+            </div>
+
+            <div class="health-container" id="exercise-container">
+                <h2>Exercise/Yoga</h2>
+                <button class="toggle-btn" onclick="toggleSection('exercise-info')">Info</button>
+                <div class="info" id="exercise-info">
+                    <p id="exercise-text"></p>
+                </div>
+            </div>
+
+            <div class="health-container" id="screentime-container">
+                <h2>Screen Time</h2>
+                <button class="toggle-btn" onclick="toggleSection('screentime-info')">Info</button>
+                <div class="info" id="screentime-info">
+                    <p id="screentime-text"></p>
+                </div>
+            </div>
+
+            <div class="health-container" id="mentalhealth-container">
+                <h2>Mental Health</h2>
+                <button class="toggle-btn" onclick="toggleSection('mentalhealth-info')"> Info</button>
+                <div class="info" id="mentalhealth-info">
+                    <p id="mentalhealth-text"></p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Plantopedia. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+    <script src="routine js.js"></script>
+</body>
+</html>

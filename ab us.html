@@ -1,0 +1,70 @@
+<!DOCTYPE html> 
+<html>
+<head>
+    <title>About Us</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="ab us css.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="https://i.ibb.co/BnVgmLj/logo-removebg-preview.png" alt="Logo" class="logo">
+            </div>
+            <nav>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="http://127.0.0.1:5500/land%20page.html">Home</a></li>
+                    <li><a href="http://127.0.0.1:5500/ab%20us.html">About Us</a></li>
+                    <li><a href="http://127.0.0.1:5500/contact.html">Contact</a></li>
+                    <li><a href="#" class="btn">Login/Sign Up</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Section -->
+    <section class="about" id="about">
+        <div class="main">
+            <img src="https://i.ibb.co/BnVgmLj/logo-removebg-preview.png" alt="About Us">
+            <div class="all-text">
+                <h4>ABOUT US</h4>
+                <h1>PLANTOPEDIA</h1>
+                <p>As people increasingly embrace healthy lifestyles, organic foods, and sustainable living practices, there is a growing interest in plants, including herbs, vegetables, fruits, and flowers. However, many individuals face difficulties in finding accessible, reliable, and well-organized information about these plants. Information is often scattered across various sources, making it challenging for users whether they are beginners or experts to gain the knowledge they need efficiently.</p>
+                <p>Enthusiasts such as gardeners, students, chefs, and individuals focused on health and wellness often seek quick access to details about plant identification, seasonal growth patterns, and nutritional value. The lack of a centralized platform makes it difficult for them to make informed decisions.</p>
+                <p>This project aims to bridge that gap by developing an easy-to-navigate website that consolidates detailed information on herbs. The platform will empower users by providing relevant insights into the uses, benefits, and availability of various plants, encouraging engagement and learning in an enjoyable way.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Plantopedia. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Team</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: url('https://i.ibb.co/KrWD8bW/b-image.jpg') no-repeat center center/cover;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    header {
+      font-family: "Dosis", sans-serif;
+      background: #c3e9c2;
+      color: rgb(0, 0, 0);
+      padding: 20px 0;
+      width: 100%;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    header .container {
+      width: 90%;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+    }
+
+    .logo img {
+      width: 100px;
+      height: auto;
+    }
+
+    /* Hamburger Menu Styles */
+    .hamburger {
+      display: none;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 10px;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 25px;
+      height: 3px;
+      background: black;
+      margin: 5px 0;
+      transition: 0.3s;
+    }
+
+    .hamburger.active span:nth-child(1) {
+      transform: rotate(45deg) translate(5px, 5px);
+    }
+
+    .hamburger.active span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .hamburger.active span:nth-child(3) {
+      transform: rotate(-45deg) translate(5px, -5px);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+    }
+
+    nav ul li {
+      margin-left: 20px;
+    }
+
+    nav ul li a {
+      color: rgb(0, 0, 0);
+      text-decoration: none;
+      font-size: 16px;
+      padding: 10px 15px;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    nav ul li a:hover {
+      background: white;
+      color: #2a9d8f;
+      border-radius: 5px;
+    }
+
+    .btn {
+      background: white;
+      color: #2a9d8f;
+      font-weight: bold;
+      border-radius: 5px;
+    }
+
+    .btn:hover {
+      background: #e9ecef;
+    }
+
+    /* Team Section Styles */
+    .team-section {
+      width: 100%;
+      padding: 20px;
+      max-width: 1000px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .team-section h1 {
+      margin-bottom: 40px;
+      color: #333;
+    }
+
+    .team-member {
+      display: flex;
+      align-items: center;
+      margin-bottom: 30px;
+      padding: 20px;
+      box-shadow: 0 10px 12px rgba(0, 0, 0, 0.1);
+      border-radius: 8px;
+      transition: transform 0.3s, box-shadow 0.3s;
+      background: rgba(255, 255, 255, 0.9);
+    }
+
+    .team-member:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .member-photo {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      overflow: hidden;
+      margin-right: 20px;
+    }
+
+    .member-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .member-info h2 {
+      color: #000000;
+      margin-bottom: 10px;
+    }
+
+    .member-info p {
+      color: #666;
+      margin-bottom: 5px;
+    }
+
+    .member-info p span {
+      font-weight: bold;
+    }
+
+    footer {
+      background: #c3e9c2;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      width: 100%;
+      margin-top: auto;
+    }
+
+    footer p {
+      margin-bottom: 10px;
+    }
+
+    footer .social-links a {
+      color: rgb(0, 0, 0);
+      margin: 0 10px;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    footer .social-links a:hover {
+      color: #e9ecef;
+    }
+
+    /* Responsive Design */
+    @media screen and (max-width: 768px) {
+      .hamburger {
+        display: block;
+      }
+
+      nav ul {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #c3e9c2;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+      }
+
+      nav ul.active {
+        display: flex;
+      }
+
+      nav ul li {
+        margin: 0;
+        padding: 10px 0;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+      }
+
+      nav ul li:last-child {
+        border-bottom: none;
+      }
+
+      nav ul li a {
+        display: block;
+      }
+
+      .team-member {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px;
+      }
+
+      .member-photo {
+        margin: 0 0 20px 0;
+      }
+
+      .team-section {
+        padding: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">
+        <img src="https://i.ibb.co/BnVgmLj/logo-removebg-preview.png" alt="Logo">
+      </div>
+      <nav>
+        <button class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul id="nav-menu">
+          <li><a href="http://127.0.0.1:5500/land%20page.html">Home</a></li>
+          <li><a href="http://127.0.0.1:5500/ab%20us.html">About Us</a></li>
+          <li><a href="http://127.0.0.1:5500/contact.html">Contact</a></li>
+          <li><a href="#" class="btn">Login/Sign Up</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  
+  <!-- Rest of the content remains the same -->
+  <div class="team-section">
+    <h1>Meet Our Team</h1>
+    <div class="team-member">
+      <div class="member-photo">
+        <img src="https://i.ibb.co/QQgV2zN/amun.jpg" alt="Team Member 1">
+      </div>
+      <div class="member-info">
+        <h2>Aman Nadaf</h2>
+        <p><span>Role:</span> Frontend Developer</p>
+        <p><span>Email:</span> amannadaf887@gmail.com</p>
+      </div>
+    </div>
+    <div class="team-member">
+      <div class="member-photo">
+        <img src="https://via.placeholder.com/150" alt="Team Member 2">
+      </div>
+      <div class="member-info">
+        <h2>Keerthi Katwa</h2>
+        <p><span>Role:</span> Backend Developer</p>
+        <p><span>Email:</span> keerthikatwa@gmail.com</p>
+      </div>
+    </div>
+    <div class="team-member">
+      <div class="member-photo">
+        <img src="https://via.placeholder.com/150" alt="Team Member 3">
+      </div>
+      <div class="member-info">
+        <h2>Nivedita Lakhshetty</h2>
+        <p><span>Role:</span> UI/UX Designer</p>
+        <p><span>Email:</span> niveditalakhshetty@gmail.com</p>
+      </div>
+    </div>
+    <div class="team-member">
+      <div class="member-photo">
+        <img src="https://i.ibb.co/Dg80CNj/rahul-1.jpg" alt="Team Member 4">
+      </div>
+      <div class="member-info">
+        <h2>Rahul Kulkarni</h2>
+        <p><span>Role:</span> Project Manager</p>
+        <p><span>Email:</span> rahulkulkarni1229@gmail.com</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2024 Plantopedia. All rights reserved.</p>
+    <div class="social-links">
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">Twitter</a>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('nav-menu');
+
+    hamburger.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+      hamburger.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
